@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+  background-color: #ffffff; /* This is the white floor the teal melts into */
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --primary: 173 80% 16%;
+    --secondary: 22 94% 53%; /* Your orange highlight */
+    --radius: 0.75rem;
+  }
+}
+
+.hero-dots {
+  background-image: radial-gradient(rgba(255,255,255,0.1) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
